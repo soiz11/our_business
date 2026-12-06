@@ -33,7 +33,11 @@ const HeroSection = () => {
 
           {/* Benefits */}
           <ul className="mt-8 space-y-3.5">
-            {["Free consultation", "No tech skills needed"].map((item) => (
+            {[
+              "Free consultation",
+              "No tech skills needed",
+              "Design, development & marketing",
+            ].map((item) => (
               <li key={item} className="flex items-center gap-3">
                 <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-extra text-[#19152D]">
                   <Check className="h-3.5 w-3.5 stroke-[3]" />

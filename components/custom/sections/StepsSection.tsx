@@ -19,7 +19,7 @@ const STEPS = [
 
 const StepsSection = () => {
   return (
-    <section className="w-full py-10 px-40">
+    <section className="w-full py-10 px-40 shadow-2xl">
       <div className="grid gap-10 md:grid-cols-3 place-items-center md:gap-0">
         {STEPS.map((step, i) => (
           <div
